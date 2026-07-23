@@ -40,8 +40,39 @@ export const ProvaSocialWhatsapp: React.FC = () => {
         
         <div className="text-center reveal mb-10">
           <h2 className="text-2xl sm:text-4xl font-bold text-[#F5F7FA] tracking-tight">
-            Resultado de quem já está dentro
+            Alguns de nossos cases de sucesso
           </h2>
+        </div>
+
+        {/* Depoimentos em Vídeo */}
+        <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-center gap-6 sm:gap-8 mb-10 sm:mb-12 reveal-scale">
+          {/* Video 1 - Horizontal Widescreen (16:9) */}
+          <div className="w-full md:flex-1">
+            <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-white/15 bg-slate-900/80 shadow-2xl transition-all duration-300 hover:border-[#22D3A6]/50 hover:shadow-[0_0_25px_rgba(34,211,166,0.15)]">
+              <iframe
+                src="https://player.vimeo.com/video/1212392009?autoplay=1&muted=1&title=0&byline=0&portrait=0&badge=0"
+                className="absolute top-0 left-0 w-full h-full rounded-2xl"
+                frameBorder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowFullScreen
+                title="Depoimento em Vídeo 01"
+              ></iframe>
+            </div>
+          </div>
+
+          {/* Video 2 - Vertical Format (9:16) */}
+          <div className="w-full max-w-[280px] sm:max-w-[310px] md:w-[310px] shrink-0">
+            <div className="relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-white/15 bg-slate-900/80 shadow-2xl transition-all duration-300 hover:border-[#22D3A6]/50 hover:shadow-[0_0_25px_rgba(34,211,166,0.15)]">
+              <iframe
+                src="https://player.vimeo.com/video/1212392010?autoplay=1&muted=1&title=0&byline=0&portrait=0&badge=0"
+                className="absolute top-0 left-0 w-full h-full rounded-2xl"
+                frameBorder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowFullScreen
+                title="Depoimento em Vídeo 02"
+              ></iframe>
+            </div>
+          </div>
         </div>
 
         {/* Composite Clean Screenshot Gallery */}

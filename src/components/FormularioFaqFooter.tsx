@@ -111,31 +111,13 @@ export const FormularioFaqFooter: React.FC = () => {
 
           <div className="flex items-center gap-3">
             <a
-              href={whatsappUrl}
+              href="https://www.instagram.com/saleslabcompany"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 rounded-xl glass-card border border-white/10 text-[#F5F7FA] hover:text-[#22D3A6] hover:border-[#22D3A6]/40 transition-all hover:scale-105"
-              aria-label="WhatsApp Direct"
+              aria-label="Instagram Sales Lab Company"
             >
-              <MessageCircle className="w-4 h-4" />
-            </a>
-            <a
-              href="https://instagram.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-xl glass-card border border-white/10 text-[#F5F7FA] hover:text-[#22D3A6] hover:border-[#22D3A6]/40 transition-all hover:scale-105"
-              aria-label="Instagram"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-xl glass-card border border-white/10 text-[#F5F7FA] hover:text-[#22D3A6] hover:border-[#22D3A6]/40 transition-all hover:scale-105"
-              aria-label="LinkedIn"
-            >
-              <Linkedin className="w-4 h-4" />
+              <Instagram className="w-5 h-5" />
             </a>
           </div>
 
